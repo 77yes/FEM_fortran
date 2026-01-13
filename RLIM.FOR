@@ -1,0 +1,6 @@
+      SUBROUTINE RLIM(I,R,M)
+      DOUBLE PRECISION R
+      DIMENSION R(911)
+      CALL OBMSUB(I,1,R)
+      RETURN
+      END
